@@ -7,7 +7,7 @@ import pandas as pd
 reg = joblib.load("models/regression_model.pkl")
 clf = joblib.load("models/classification_model.pkl")
 
-st.title("🚁 Drone Delivery ML Simulation")
+st.title("🚁 Drone Delivery  imulation")
 
 # User inputs
 distance = st.slider("Distance (km)", 1.0, 15.0, 5.0)
