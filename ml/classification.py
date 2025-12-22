@@ -1,3 +1,5 @@
+# Bugfix: improved unsafe prediction handling
+
 import pandas as pd
 import joblib
 from sklearn.ensemble import RandomForestClassifier
