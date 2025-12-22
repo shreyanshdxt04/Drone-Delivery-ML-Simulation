@@ -9,7 +9,7 @@ import pandas as pd
 reg = joblib.load("models/regression_model.pkl")
 clf = joblib.load("models/classification_model.pkl")
 
-st.title("🚁 one Delivery ML Dashboard")
+st.title("🚁 Smart Drone Delivery ML Dashboard")
 
 # User inputs
 distance = st.slider("Distance (km)", 1.0, 15.0, 5.0)
